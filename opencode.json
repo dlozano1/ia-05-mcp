@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "computer-use": {
+        "type": "local",
+        "command": ["npx", "-y", "@zavora-ai/computer-use-mcp"],
+        "disabled": true,
+        "environment": {
+          "COMPUTER_USE_ALLOWED_APPS": "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App,CalculatorApp.exe,ApplicationFrameHost.exe",
+          "COMPUTER_USE_FS_ROOTS": "."
+        }
+      }
+    }
+  }
+}

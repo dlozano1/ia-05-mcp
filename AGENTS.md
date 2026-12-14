@@ -3,6 +3,7 @@
 # MCPs
 - GitHub MCP: configured globally; use it to read, create and close the issues of this repository. The token is read from ~/.secrets/github_token. Never write the token in any file.
 - Playwright MCP: available to inspect, debug and interact with the page in a real browser.
+- computer-use MCP: desktop control, only for the apps listed in COMPUTER_USE_ALLOWED_APPS. Disable it ("disabled": true) when not in use.
 # Fixing an issue
 1. Reproduce the bug with the Playwright MCP before touching the code.
 2. Fix only that bug.
