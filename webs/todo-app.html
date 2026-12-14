@@ -154,7 +154,7 @@
     const clearCompleted = document.getElementById("clearCompleted");
     const filterButtons = document.querySelectorAll("[data-filter]");
 
-    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    let tasks = JSON.parse(localStorage.getItem("todoTasks")) || [];
     let currentFilter = "all";
 
     function saveTasks() {
